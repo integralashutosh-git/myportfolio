@@ -1,0 +1,13 @@
+.Profile{
+width:315px;
+height:315px;
+padding:5px;
+border-radius: 50%;
+box-shadow:0 0 15px rgba(255, 0,150,0.6);
+background-color: linear-gradient(135 deg,#0f2027,#203a43,#2c5364,#3a0ca3,#7209b7);
+}
+.Profile img{
+width:290px;;
+height:290px;
+padding-bottom: 3px;;
+}
